@@ -18,7 +18,7 @@ export type Database = {
         Row: {
           amount_ngn: number
           category: string
-          features: Json
+          features: NonNullable<Json>
           is_sold: boolean
           price: string
           product_id: string
@@ -28,10 +28,11 @@ export type Database = {
           sold_order_reference: string | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           amount_ngn: number
           category: string
-          features?: Json
+          features?: NonNullable<Json>
           is_sold?: boolean
           price: string
           product_id: string
@@ -44,7 +45,7 @@ export type Database = {
         Update: {
           amount_ngn?: number
           category?: string
-          features?: Json
+          features?: NonNullable<Json>
           is_sold?: boolean
           price?: string
           product_id?: string
@@ -68,6 +69,7 @@ export type Database = {
           reference: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           amount_ngn: number
           claim_token_hash?: string | null
@@ -120,6 +122,7 @@ export type Database = {
           product_id: string | null
           title: string | null
         }
+        ComputedFields: never
         Insert: {
           amount_ngn?: number | null
           category?: string | null
