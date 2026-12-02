@@ -38,3 +38,5 @@ Create Korapay payment sessions only in a validated TanStack server function; th
 Persist payment and inventory state in Lovable Cloud; only server-verified payments may claim a listing or release its per-site credentials, never browser redirects or unverified callbacks.
 
 Generate buyer website-source ZIPs from client-safe per-listing templates, separate from payment handlers, so packages cannot include marketplace secrets.
+
+Use Nitro's Vercel preset for production deployment so server-verified payments, webhooks, and credential delivery remain server-side; keep deployment configuration separate from page presentation.
