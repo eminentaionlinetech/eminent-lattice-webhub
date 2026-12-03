@@ -14,4 +14,4 @@
 - [x] Replace marketplace wireframes with real demo imagery and add route and listing tests.
 - [x] Configure Vercel's server-backed Nitro deployment while preserving the existing UI and all six preview routes.
 - [x] Keep the Korapay server functions, webhook, and source-package delivery in the Vercel runtime instead of a static-only export.
-- [ ] Copy the existing payment and per-site credential secrets into the Vercel project and verify a live production checkout; Vercel project access is not connected here.
+- [ ] Complete Vercel production checkout verification; blocked because Vercel project access is not connected and Lovable Cloud's privileged database key is not exportable, so the Vercel runtime cannot yet perform the app's protected payment and inventory operations.
